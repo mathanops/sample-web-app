@@ -19,7 +19,7 @@ phases:
       - python setup.py bdist_wheel
   post_build:
     commands:
-      - echo Build completed on Tue Dec 29 07:17:06 UTC 2026
+      - echo Build completed on `date`
 
 artifacts:
   files:
